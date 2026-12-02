@@ -1,4 +1,5 @@
 import Logo from '../Logo.js';
+import DevCredit from '../DevCredit.js';
 import { telHref } from '@/lib/site.js';
 
 export default function Footer({ t, business }) {
@@ -51,6 +52,7 @@ export default function Footer({ t, business }) {
         <span>
           © {new Date().getFullYear()} {business.name}
         </span>
+        <DevCredit />
         <span className="secure-note">
           <svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6 10V8a6 6 0 1112 0v2m-13 0h14v11H5z" fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" />

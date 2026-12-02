@@ -64,6 +64,9 @@ p { margin: 0 0 12px; }
 .a-brand-top { padding: 8px 4px; }
 .a-brand-top svg { width: 28px; height: 28px; }
 .a-main { max-width: 1180px; margin: 0 auto; padding: 20px 16px 60px; }
+.a-footer { padding: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: .8125rem; text-align: center; }
+.a-footer a { color: var(--brand); font-weight: 600; text-decoration: none; }
+.a-footer a:hover { text-decoration: underline; }
 @media (min-width: 960px) {
   .a-sidebar { transform: none; }
   .a-page { margin-left: 264px; }
@@ -271,6 +274,10 @@ details[open] summary { margin-bottom: 12px; }
 details > label { margin-bottom: 12px; }
 
 .a-login { min-height: 100vh; display: grid; place-items: center; padding: 16px; }
+/* Guest pages: the footer sits at the bottom of the screen, under the centred card. */
+.a-guest { display: flex; flex-direction: column; min-height: 100vh; min-height: 100dvh; }
+.a-guest > .a-main { flex: 1 0 auto; display: flex; flex-direction: column; width: 100%; padding-bottom: 24px; }
+.a-guest .a-login { flex: 1 0 auto; min-height: 0; }
 .a-login .a-card { width: 100%; max-width: 380px; }
 .a-login-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 18px; }
 

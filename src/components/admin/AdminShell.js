@@ -3,6 +3,7 @@
 import { Fragment, Suspense, useEffect, useState } from 'react';
 import { usePathname, useSearchParams } from 'next/navigation';
 import Logo from '../Logo.js';
+import DevCredit from '../DevCredit.js';
 import Icon from './icons.js';
 import { MESSAGES, ERRORS } from '@/lib/admin-messages.js';
 
@@ -142,6 +143,9 @@ export default function AdminShell({ businessName, username, badges, logout, chi
           </Suspense>
           {children}
         </main>
+        <footer className="a-footer">
+          <DevCredit />
+        </footer>
       </div>
     </>
   );
